@@ -1,4 +1,4 @@
-const CACHE = 'eclaircie-v1';
+const CACHE = 'eclaircie-v2';
 const FILES = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './icon-180.png'];
 
 self.addEventListener('install', (event) => {
